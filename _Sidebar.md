@@ -1,1 +1,0 @@
-* [Description English]{https://github.com/JiahnChoi/GachonGangChu/wiki/Description-English}
