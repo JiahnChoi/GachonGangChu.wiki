@@ -117,4 +117,26 @@ A person who gives 40 points to a particular professor discovers the same charac
     fp = fpgrowth(df, min_support=0.2, use_colnames=True)
     result_fp = pd.DataFrame(fp)
 
+### - Recommendation
+    final = pd.concat([final, lecture[lecture['교수성명'].str.contains(fav_pro)]])
+    for pro in recommend['교수성명']:
+        for prof in lecture['교수성명']:
+            if pro == prof and count != num_prolec:
+                final = pd.concat([final, lecture[lecture['교수성명'].str.contains(prof)]])
+                count = count + 1
+                continue
+
+    final.drop_duplicates(['교과명'], keep='first', inplace=True, ignore_index=False)
+    for lec1 in final['교과명']:
+        for lec2 in lecture['교과명']:
+            if lec1 == lec2:
+                lecture = lecture[~lecture['교과명'].str.contains(lec1, na=False, case=False)]
+
+    lecture = lecture.sort_values(by=['점수'], axis=0, ascending=False)
+    lecture.drop_duplicates(['교과명'], keep='first', inplace=True, ignore_index=False)
+    final = pd.concat([final, lecture])
+    print('전공 추천 목록입니다.')
+    final.drop(['점수'], axis=1, inplace=True)
+    return final
+
 ## 3. 민영이 여기다 쓰면 됨
