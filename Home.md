@@ -9,6 +9,7 @@ Welcome to the **GachonGangChu** wiki!
    
 # Members
    
-* **조병근**  jbg0528@naver.com
+* **조병근**  
+> jbg0528@naver.com
 * **조민영** 
 * **최지안**
