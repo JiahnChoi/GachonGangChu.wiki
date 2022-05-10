@@ -135,7 +135,6 @@ A person who gives 40 points to a particular professor discovers the same charac
     lecture = lecture.sort_values(by=['점수'], axis=0, ascending=False)
     lecture.drop_duplicates(['교과명'], keep='first', inplace=True, ignore_index=False)
     final = pd.concat([final, lecture])
-    print('전공 추천 목록입니다.')
     final.drop(['점수'], axis=1, inplace=True)
     return final
 
