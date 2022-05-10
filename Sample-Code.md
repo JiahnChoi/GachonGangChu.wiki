@@ -4,6 +4,7 @@ Only Chrome version 92 and previous gachon subject Search version is supported.
 Crawl year, semester, subject etc from gachon university homepage.    
 You should change the path of chromedriver to your own on the first line of the code.
 
+''' python
     driver = webdriver.Chrome('C:/Users/USer/chromedriver_win32/chromedriver.exe')
     driver.get('http://sg.gachon.ac.kr/main?attribute=timeTable&gbn=P&lang=ko%27%27')
     driver.maximize_window()
