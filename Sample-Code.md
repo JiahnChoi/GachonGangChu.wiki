@@ -1,7 +1,5 @@
 # System Flow   
 ## 1. Data Crawling
-I referred to the SKT recommendation system education lecture materials.   
-Each professor's score was predicted using Matrix Factorization.
 Only Chrome version 92 and previous gachon subject Search version is supported.    
 Crawl year, semester, subject etc from gachon university homepage.    
 You should change the path of chromedriver to your own on the first line of the code.
@@ -47,6 +45,9 @@ You should change the path of chromedriver to your own on the first line of the 
     test.tail()
 
 ## 2. Predict grade
+I referred to the SKT recommendation system education lecture materials.   
+Each professor's score was predicted using Matrix Factorization.
+
     class MatrixFactorization():
         def __init__(self, R, k, learning_rate, reg_param, epochs, verbose=False):
             self._R = R
