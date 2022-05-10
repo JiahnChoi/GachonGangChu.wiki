@@ -19,6 +19,7 @@ Crawl year, semester, subject etc from gachon university homepage.
     ddelement = Select(driver.find_element_by_id('p_maj_cd'))
     ddelement.select_by_visible_text('AI·소프트웨어학부(소프트웨어전공)')
     button = driver.find_element_by_css_selector('button').click()
+
     GU_dict = {'outline':[],
                'goal' : []
                 }
