@@ -5,6 +5,6 @@ Welcome to the **GachonGangChu** wiki!
 [2. Overview](https://github.com/JiahnChoi/GachonGangChu/wiki/Overview, "Overview")   
 [3. Sample Code](https://github.com/JiahnChoi/GachonGangChu/wiki/Sample-Code, "Sample Code")   
 # Members
-* **조병근** jbg0528@naver.com
+* **조병근**  jbg0528@naver.com
 * **조민영** 
 * **최지안**
