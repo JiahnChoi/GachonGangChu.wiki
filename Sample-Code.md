@@ -3,12 +3,14 @@
     driver = webdriver.Chrome('C:/Users/USer/chromedriver_win32/chromedriver.exe')
     driver.get('http://sg.gachon.ac.kr/main?attribute=timeTable&gbn=P&lang=ko%27%27')
     driver.maximize_window()
+
     select = Select(driver.find_element_by_id('year'))
     select.select_by_value('2020')
     select = Select(driver.find_element_by_id('hakgi'))
     select.select_by_value('20')
     select = Select(driver.find_element_by_id('p_isu_cd'))
     select.select_by_value('1')
+
     ddelement = Select(driver.find_element_by_id('p_univ_cd'))
     ddelement.select_by_visible_text('IT융합대학')
     ddelement = Select(driver.find_element_by_id('p_maj_cd'))
@@ -17,6 +19,7 @@
     GU_dict = {'outline':[],
                'goal' : []
                 }
+
     for i in range(0,999):
         plan = driver.find_elements_by_css_selector('.xi-paper')[i].click()
         driver.switch_to_window(driver.window_handles[-1])
@@ -32,5 +35,6 @@
         GU_dict['goal'].append(body.text)
         driver.close()
         driver.switch_to.window(driver.window_handles[0])
+
     test = pd.DataFrame.from_dict(GU_dict)
     test.tail()
