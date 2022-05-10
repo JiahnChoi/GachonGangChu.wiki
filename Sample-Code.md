@@ -1,5 +1,7 @@
 # System Flow   
 ## 1. Data Crawling
+I referred to the SKT recommendation system education lecture materials.   
+Each professor's score was predicted using Matrix Factorization.
 Only Chrome version 92 and previous gachon subject Search version is supported.    
 Crawl year, semester, subject etc from gachon university homepage.    
 You should change the path of chromedriver to your own on the first line of the code.
