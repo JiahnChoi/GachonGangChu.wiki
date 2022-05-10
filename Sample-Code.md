@@ -45,7 +45,7 @@ You should change the path of chromedriver to your own on the first line of the 
     test.tail()
 
 ## 2. Hybrid Filtering
-### - Predict grade
+### Predict grade
 I referred to the SKT recommendation system education lecture materials.   
 Each professor's rating was predicted using MatrixFactorization with the ratings of students who took each professor before.
 
@@ -106,7 +106,7 @@ Each professor's rating was predicted using MatrixFactorization with the ratings
      factorizer.fit()
      result = factorizer.get_complete_matrix()
 
-### - Find Associations
+### Find Associations
 We find a correlation by applying FP-growth to data applied with MatrixFactorization and Stochastic gradient descent.     
 A person who gives 40 points to a particular professor discovers the same characteristics as another particular professor giving 20 points.
 
