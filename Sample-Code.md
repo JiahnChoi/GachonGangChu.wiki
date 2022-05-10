@@ -22,23 +22,17 @@ GU_dict = {'outline':[],
 for i in range(0,999):
     plan = driver.find_elements_by_css_selector('.xi-paper')[i].click()
     driver.switch_to_window(driver.window_handles[-1])
-
     table = driver.find_elements_by_class_name('tbl-view')[2]
     tbody = table.find_element_by_tag_name("tbody")
     rows = tbody.find_element_by_tag_name("tr")
     body= rows.find_element_by_tag_name("td")
-
     GU_dict['outline'].append(body.text)
-
     table = driver.find_elements_by_class_name('tbl-view')[3]
     tbody = table.find_element_by_tag_name("tbody")
     rows = tbody.find_element_by_tag_name("tr")
     body= rows.find_element_by_tag_name("td")
-
     GU_dict['goal'].append(body.text)
-
     driver.close()
     driver.switch_to.window(driver.window_handles[0])
-
 test = pd.DataFrame.from_dict(GU_dict)
 test.tail()
