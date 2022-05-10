@@ -44,7 +44,8 @@ You should change the path of chromedriver to your own on the first line of the 
     test = pd.DataFrame.from_dict(GU_dict)
     test.tail()
 
-## 2. Predict grade
+## 2. Hybrid Filtering
+### - Predict grade
 I referred to the SKT recommendation system education lecture materials.   
 Each professor's rating was predicted using MatrixFactorization with the ratings of students who took each professor before.
 
