@@ -1,5 +1,7 @@
 # System Flow   
 ## 1. Data Crawling
+Only Chrome version 92 and previous gachon subject Search version is supported.    
+Crawl year, semester, subject etc from gachon university homepage.
     driver = webdriver.Chrome('C:/Users/USer/chromedriver_win32/chromedriver.exe')
     driver.get('http://sg.gachon.ac.kr/main?attribute=timeTable&gbn=P&lang=ko%27%27')
     driver.maximize_window()
