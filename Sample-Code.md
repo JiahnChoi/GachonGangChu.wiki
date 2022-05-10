@@ -46,7 +46,7 @@ You should change the path of chromedriver to your own on the first line of the 
 
 ## 2. Predict grade
 I referred to the SKT recommendation system education lecture materials.   
-Each professor's score was predicted using Matrix Factorization.
+Each professor's rating was predicted using MatrixFactorization with the ratings of students who took each professor before.
 
     class MatrixFactorization():
         def __init__(self, R, k, learning_rate, reg_param, epochs, verbose=False):
