@@ -116,3 +116,5 @@ A person who gives 40 points to a particular professor discovers the same charac
     df = pd.DataFrame(te_ary, columns=te.columns_)
     fp = fpgrowth(df, min_support=0.2, use_colnames=True)
     result_fp = pd.DataFrame(fp)
+
+## 3. 민영이 여기다 쓰면 됨
