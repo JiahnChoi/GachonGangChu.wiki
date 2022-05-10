@@ -1,7 +1,7 @@
 # System Flow   
 ## 1. Data Crawling
 Only Chrome version 92 and previous gachon subject Search version is supported.    
-Crawl year, semester, subject etc from gachon university homepage.
+Crawl year, semester, subject etc from gachon university homepage.    
 You should change the path of chromedriver to your own on the first line of the code.
 
     driver = webdriver.Chrome('C:/Users/USer/chromedriver_win32/chromedriver.exe')
