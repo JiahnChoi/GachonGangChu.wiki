@@ -140,7 +140,7 @@ Recommend using students' past lecture records. **Final** Dataframe is the list 
     final.drop(['점수'], axis=1, inplace=True)
     return final
 
-### - Recommendation 2 
+##3. Recommend new 
 Recommend a new professor or a new lecture. **new_result** Dataframe is the list of recommendation.
 
     new = pd.DataFrame()
