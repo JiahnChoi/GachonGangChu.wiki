@@ -6,8 +6,8 @@ Welcome to the **GachonGangChu** wiki!
 [3. Sample Code](https://github.com/JiahnChoi/GachonGangChu/wiki/Sample-Code, "Sample Code")   
 # Members
 1. 조병근
-* jbg0528@naver.com
+   - jbg0528@naver.com
 2. 조민영
-* 
+   - 
 3. 최지안
-*
+   -
