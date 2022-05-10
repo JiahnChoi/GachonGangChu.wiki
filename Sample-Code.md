@@ -1,19 +1,19 @@
 # System Flow   
 ## 1. Data Crawling
     from selenium import webdriver
-from selenium.webdriver.support.ui import Select
-driver = webdriver.Chrome('C:/Users/USer/chromedriver_win32/chromedriver.exe')
-driver.get('http://sg.gachon.ac.kr/main?attribute=timeTable&gbn=P&lang=ko%27%27')
-driver.maximize_window()
-select = Select(driver.find_element_by_id('year'))
-select.select_by_value('2020')
-select = Select(driver.find_element_by_id('hakgi'))
-select.select_by_value('20')
-select = Select(driver.find_element_by_id('p_isu_cd'))
-select.select_by_value('1')
-ddelement = Select(driver.find_element_by_id('p_univ_cd'))
-ddelement.select_by_visible_text('IT융합대학')
-ddelement = Select(driver.find_element_by_id('p_maj_cd'))
+    from selenium.webdriver.support.ui import Select
+    driver = webdriver.Chrome('C:/Users/USer/chromedriver_win32/chromedriver.exe')
+    driver.get('http://sg.gachon.ac.kr/main?attribute=timeTable&gbn=P&lang=ko%27%27')
+    driver.maximize_window()
+    select = Select(driver.find_element_by_id('year'))
+    select.select_by_value('2020')
+    select = Select(driver.find_element_by_id('hakgi'))
+    select.select_by_value('20')
+    select = Select(driver.find_element_by_id('p_isu_cd'))
+    select.select_by_value('1')
+    ddelement = Select(driver.find_element_by_id('p_univ_cd'))
+    ddelement.select_by_visible_text('IT융합대학')
+    ddelement = Select(driver.find_element_by_id('p_maj_cd'))
 ddelement.select_by_visible_text('AI·소프트웨어학부(소프트웨어전공)')
 button = driver.find_element_by_css_selector('button').click()
 GU_dict = {'outline':[],
