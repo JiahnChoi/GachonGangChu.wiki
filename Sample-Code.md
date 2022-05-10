@@ -117,7 +117,9 @@ A person who gives 40 points to a particular professor discovers the same charac
     fp = fpgrowth(df, min_support=0.2, use_colnames=True)
     result_fp = pd.DataFrame(fp)
 
-### - Recommendation 1 (Recommend using students' past lecture records)
+### - Recommendation 1
+Recommend using students' past lecture records. **Final** Dataframe is the list of recommendation.
+
     final = pd.concat([final, lecture[lecture['교수성명'].str.contains(fav_pro)]])
     for pro in recommend['교수성명']:
         for prof in lecture['교수성명']:
@@ -138,7 +140,9 @@ A person who gives 40 points to a particular professor discovers the same charac
     final.drop(['점수'], axis=1, inplace=True)
     return final
 
-### - Recommendation 2 (Recommend a new professor or a new lecture)
+### - Recommendation 2 
+Recommend a new professor or a new lecture. **new_result** Dataframe is the list of recommendation.
+
     new = pd.DataFrame()
     new_lec = pd.DataFrame()
     new_all = pd.concat([prev, past])
