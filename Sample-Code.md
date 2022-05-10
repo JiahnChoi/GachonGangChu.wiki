@@ -63,13 +63,11 @@ You should change the path of chromedriver to your own on the first line of the 
             self._b = np.mean(self._R[np.where(self._R != 0)])
             self._training_process = []
             for epoch in range(self._epochs):
-            
                 xi, yi = self._R.nonzero()
                 for i, j in zip(xi, yi):
                     self.gradient_descent(i, j, self._R[i, j])
                 cost = self.cost()
                 self._training_process.append((epoch, cost))
-
             if self._verbose == True and ((epoch + 1) % 10 == 0):
                 print("Iteration: %d ; cost = %.4f" % (epoch + 1, cost))
 
