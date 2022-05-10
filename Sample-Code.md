@@ -105,3 +105,12 @@ Each professor's rating was predicted using MatrixFactorization with the ratings
      factorizer = MatrixFactorization(R, k=3, learning_rate=0.01, reg_param=0.01, epochs=1000, verbose=False)
      factorizer.fit()
      result = factorizer.get_complete_matrix()
+
+### - Find Associations
+
+    sgd_np = sgd_df.to_numpy()
+    te = TransactionEncoder()
+    te_ary = te.fit(sgd_np).transform(sgd_np)
+    df = pd.DataFrame(te_ary, columns=te.columns_)
+    fp = fpgrowth(df, min_support=0.2, use_colnames=True)
+    result_fp = pd.DataFrame(fp)
