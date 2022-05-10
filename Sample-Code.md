@@ -117,7 +117,7 @@ A person who gives 40 points to a particular professor discovers the same charac
     fp = fpgrowth(df, min_support=0.2, use_colnames=True)
     result_fp = pd.DataFrame(fp)
 
-### - Recommendation
+### - Recommendation 1 (Recommend using students' past lecture records)
     final = pd.concat([final, lecture[lecture['교수성명'].str.contains(fav_pro)]])
     for pro in recommend['교수성명']:
         for prof in lecture['교수성명']:
@@ -137,5 +137,59 @@ A person who gives 40 points to a particular professor discovers the same charac
     final = pd.concat([final, lecture])
     final.drop(['점수'], axis=1, inplace=True)
     return final
+
+### - Recommendation 2 (Recommend a new professor or a new lecture)
+    new = pd.DataFrame()
+    new_lec = pd.DataFrame()
+    new_all = pd.concat([prev, past])
+    prev['ver'] = 'old'
+    SW['ver'] = 'new'
+    id_dropped = set(prev['학수번호']) - set(SW['학수번호'])
+    id_added = set(SW['학수번호']) - set(prev['학수번호'])
+    for lec_num1 in id_added:
+        for lec_num2 in SW['학수번호']:
+            if lec_num1 == lec_num2:
+                condition = (SW.학수번호 == lec_num2)
+                new = pd.concat([new, SW[condition]])
+
+    new = new.drop_duplicates(['교과명', '교수성명'])
+    lec_name = new[new['교과명'] == '졸업작품2'].index
+    new.drop(lec_name, inplace=True)
+    new_cp = new.copy()
+    for prof1 in new['교수성명']:
+        for prof2 in prev['교수성명']:
+            if prof1 == prof2:
+                new_lec = pd.concat([new_lec, new[new['교수성명'].str.contains(prof2)]])
+                new_lec = new_lec.drop_duplicates(['교과명', '교수성명'])
+                new = new[~new['교수성명'].str.contains(prof2, na=False, case=False)]
+
+    for prof1 in new_cp['교수성명']:
+        for prof2 in past['교수성명']:
+            if prof1 == prof2:
+                new_cp = new_cp[~new_cp['교수성명'].str.contains(prof2, na=False, case=False)]
+
+    for prof1 in new_cp['교수성명']:
+        for prof2 in prev['교수성명']:
+            if prof1 == prof2:
+                new_cp = new_cp[~new_cp['교수성명'].str.contains(prof2, na=False, case=False)]
+
+    new_lec.drop(['ver'], axis=1, inplace=True)
+    new_lec.drop(['점수'], axis=1, inplace=True)
+    new.drop(['ver'], axis=1, inplace=True)
+    new_cp.drop(['ver'], axis=1, inplace=True)
+    new_cp.drop(['점수'], axis=1, inplace=True)
+    condition = (new_cp.수강학년 == year)
+    condition2 = (new_lec.수강학년 == year)
+    print()
+    print('이번 학기에 수강하실 수 있는 강의 중 새로 개설된 강의입니다.')
+    if new_cp[condition].empty == True:
+        print('새로 오신 교수님이 맡은 강의가 없습니다.')
+
+    print()
+    if new_lec[condition2].empty == True:
+        print('새로 개설된 강의가 없습니다.')
+    
+    new_result=pd.concat([new_cp[condition],new_lec[condition2]])
+    return new_result
 
 ## 3. 민영이 여기다 쓰면 됨
