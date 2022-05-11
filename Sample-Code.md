@@ -1,4 +1,5 @@
 # System Flow   
+![System flow](https://user-images.githubusercontent.com/81917271/167782505-aec29a51-ac6b-43aa-b106-a29a8acc9065.PNG)
 ## 1. Data Crawling
 Only Chrome version 92 and previous gachon subject Search version is supported.    
 Crawl year, semester, subject etc from gachon university homepage.    
