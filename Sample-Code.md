@@ -253,7 +253,20 @@ Make dataframe with 'subject name list' and 'keyword list'. (Row: Subject Name L
 Write the number of keywords appearing in each subject in the data frame.
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5df73fda-4d3c-48dd-b0b0-8b3d9d7f2d43/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220511%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220511T081721Z&X-Amz-Expires=86400&X-Amz-Signature=a9ee6c2319a0ff96d99bfa28eee966e160cb0e6ccab54a2bc6638d28526e9406&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
-### 5-2. make_cosine_matrix()
+Then, fill the empty compartment with zero to calculate cosine similarity.
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/05a7f3be-6ff8-417f-8051-abeda0ece9dd/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220511%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220511T081934Z&X-Amz-Expires=86400&X-Amz-Signature=8b4da81026d1173654087aff5f66c10e731589d7b0e1db349bacd24a7bffa2f3&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
+Dataframe filled in all the blanks were saved as csv file.
+
+
+### 5-2. make_cosine_matrix()
+```
+def make_cosine_matrix(dataFrame):
+    cosine_matrix = cosine_similarity(dataFrame, dataFrame)
+    cosine_matrix_df = pd.DataFrame(cosine_matrix)
+    cosine_matrix_df.to_csv('cosine_교양.csv', index=True, encoding='euc-kr')
+
+    return cosine_matrix
+```
 
 ### 5-3. get_recommendations()
