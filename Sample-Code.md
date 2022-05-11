@@ -1,6 +1,6 @@
 # System Flow   
 1. **Hybrid Filtering**    
-![system flow](https://user-images.githubusercontent.com/81917271/167783709-01b72617-c234-452f-b1c9-7b8c06ee1688.PNG)
+![system flow](https://user-images.githubusercontent.com/81917271/167784350-a012c502-dc0b-4e8f-8e92-bd48d39b319a.PNG)
 
 ## 1. Data Crawling
 Only Chrome version 92 and previous gachon subject Search version is supported.    
