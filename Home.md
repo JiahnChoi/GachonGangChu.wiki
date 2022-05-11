@@ -14,4 +14,4 @@ Welcome to the **GachonGangChu** wiki!
 * **조민영**
   >  jjjmin0@naver.com 
 * **최지안**
-  >  이메일 적기
+  >  csj04101219@naver.com
