@@ -243,7 +243,10 @@ def countNoun(k, input):
 ```
 
 ## 5. TF-IDF
-TF-IDF stands for 'Term Frequency-Inverse Document Frequency' and is a method of weighting the importance of each word using the frequency of words and the frequency of reverse documents. TF-IDF judges that words that frequently appear in all documents are of low importance, and words that frequently appear in specific documents are of high importance.    Applying this to our topic, we judge that the word that appears a lot on all the syllabus is not an important word for that lecture. Therefore, we performed the task of picking keywords for each lecture using TF-IDF.
+TF-IDF stands for 'Term Frequency-Inverse Document Frequency' and is a method of weighting the importance of each word using the frequency of words and the frequency of reverse documents. TF-IDF judges that words that frequently appear in all documents are of low importance, and words that frequently appear in specific documents are of high importance.    
+
+Applying this to our topic, we judge that the word that appears a lot on all the syllabus is not an important word for that lecture. Therefore, we performed the task of picking keywords for each lecture using TF-IDF.
+
 
 ### 5-1. csv_to_dataFrame()
 All subject names must be taken in a list form from the csv file. -> **course_name_list**    
@@ -262,6 +265,12 @@ Dataframe filled in all the blanks were saved as csv file.
 
 
 ### 5-2. make_cosine_matrix()
+The cosine similarity is calculated using the dataFrame, which is the return value of csv_to_dataFrame().
+
+The result value was also expressed in a dataframe and saved as a new csv file.
+
+The cosine similarity is calculated through the completed dataframe and stored as a csv file.
+
 ```
 def make_cosine_matrix(dataFrame):
     cosine_matrix = cosine_similarity(dataFrame, dataFrame)
@@ -272,3 +281,30 @@ def make_cosine_matrix(dataFrame):
 ```
 
 ### 5-3. get_recommendations()
+The 'lecture name' entered by the user and the 'Cosine Similarity Dataframe' calculated earlier are received as parameter values.
+
+The similarity between the lecture entered by the user and all other lectures is taken from the 'Cosine Similarity dataframe' and sorted.
+
+The results were implemented to display only the top 5, including the area of the recommended lecture, lecture number, lecture name, and professor's name.
+```
+def get_recommendations(course, cosine_matrix):
+    
+    course_to_index = dict(zip(csv['교과명'], csv.index))
+    idx = course_to_index[course]
+
+    sim_scores = list(enumerate(cosine_matrix[idx]))
+    sim_scores = sorted(sim_scores, key=lambda x: x[1], reverse=True)
+    sim_scores = sim_scores[1:6]
+
+    course_indices = [idx[0] for idx in sim_scores]
+    courseList = csv['교과명'].iloc[course_indices].values.tolist()
+    numList = csv['학수번호'].iloc[course_indices].values.tolist()
+    areaList = csv['영역'].iloc[course_indices].values.tolist()
+    proList = csv['교수성명'].iloc[course_indices].values.tolist()
+
+    result = pd.DataFrame({"영역": areaList, "학수번호": numList, "교과명": courseList, "교수성명": proList},
+                          index=["1", "2", "3", "4", "5"])
+    result.reset_index(drop=True)
+
+    return result
+```
