@@ -202,8 +202,8 @@ Recommend a new professor or a new lecture. **new_result** Dataframe is the list
 ## 4. Keyword Extraction
 We downloaded the Excel file released by the school. Then, We added 'lecture overview' and 'lecture goals' from syllabus of each lecture and edited it into a csv file. We did a morpheme analysis and counted the number of appearances of each word.
 
-**getFromCSV()**
-     This function returns the corresponding lecture 'lecture outline' and 'lecture objective' in the csv file.
+### 4-1. getFromCSV()
+This function returns the corresponding lecture 'lecture outline' and 'lecture objective' in the csv file.
 ```
 def getFromCSV(k):
     outline = csv['outline']
