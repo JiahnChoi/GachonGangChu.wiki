@@ -217,9 +217,8 @@ def getFromCSV(k):
     return outlineNgoal
 ```
 
-
-**countNoun()** 
-
+### 4-2. countNoun() 
+This function counts the frequency of appearance of nouns and store the words and number of times in the result.
 ```
 def countNoun(k, input):
     komoran = Komoran()
@@ -242,3 +241,19 @@ def countNoun(k, input):
     csv.iat[k, 10] = result
     csv.to_csv('2020_1_교양_키워드.csv', index=False, encoding='euc-kr')
 ```
+
+## 5. TF-IDF
+TF-IDF stands for 'Term Frequency-Inverse Document Frequency' and is a method of weighting the importance of each word using the frequency of words and the frequency of reverse documents. TF-IDF judges that words that frequently appear in all documents are of low importance, and words that frequently appear in specific documents are of high importance.    Applying this to our topic, we judge that the word that appears a lot on all the syllabus is not an important word for that lecture. Therefore, we performed the task of picking keywords for each lecture using TF-IDF.
+
+### 5-1. csv_to_dataFrame()
+All subject names must be taken in a list form from the csv file. -> **course_name_list**
+Keywords for all subjects should be combined into a single list. (But, remove the same keyword) -> **keyword_Word**
+Make dataframe with 'subject name list' and 'keyword list'. (Row: Subject Name List, Column: Keyword List) -> **dataFrame**
+
+Write the number of keywords appearing in each subject in the data frame.
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5df73fda-4d3c-48dd-b0b0-8b3d9d7f2d43/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220511%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220511T081721Z&X-Amz-Expires=86400&X-Amz-Signature=a9ee6c2319a0ff96d99bfa28eee966e160cb0e6ccab54a2bc6638d28526e9406&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+
+### 5-2. make_cosine_matrix()
+
+
+### 5-3. get_recommendations()
