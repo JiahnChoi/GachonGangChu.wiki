@@ -1,5 +1,5 @@
 # System Flow   
-1. **Hybrid Filtering**    
+## 1. Hybrid Filtering   
 ![system flow](https://user-images.githubusercontent.com/81917271/167784350-a012c502-dc0b-4e8f-8e92-bd48d39b319a.PNG)
 
 ## 1. Data Crawling
@@ -48,7 +48,7 @@ You should change the path of chromedriver to your own on the first line of the 
     test.tail()
 
 ## 2. Hybrid Filtering
-### - Predict grade
+### 2-1. Predict grade
 I referred to the SKT recommendation system education lecture materials.   
 Each professor's rating was predicted using MatrixFactorization with the ratings of students who took each professor before.
 
@@ -109,7 +109,7 @@ Each professor's rating was predicted using MatrixFactorization with the ratings
      factorizer.fit()
      result = factorizer.get_complete_matrix()
 
-### - Find Associations
+### 2-2. Find Associations
 We find a correlation by applying FP-growth to data applied with MatrixFactorization and Stochastic gradient descent.     
 A person who gives 40 points to a particular professor discovers the same characteristics as another particular professor giving 20 points.
 
@@ -120,7 +120,7 @@ A person who gives 40 points to a particular professor discovers the same charac
     fp = fpgrowth(df, min_support=0.2, use_colnames=True)
     result_fp = pd.DataFrame(fp)
 
-### - Recommendation
+### 2-3. Recommendation
 Recommend using students' past lecture records. **Final** Dataframe is the list of recommendation.
 
     final = pd.concat([final, lecture[lecture['교수성명'].str.contains(fav_pro)]])
@@ -199,4 +199,4 @@ Recommend a new professor or a new lecture. **new_result** Dataframe is the list
     new_result=pd.concat([new_cp[condition],new_lec[condition2]])
     return new_result
 
-## 4. 민영이 여기다 쓰면 됨
+## 4. Keyword Extraction
