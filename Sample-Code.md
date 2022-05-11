@@ -1,6 +1,7 @@
 # System Flow   
 1. **Hybrid Filtering**    
-![System flow](https://user-images.githubusercontent.com/81917271/167782505-aec29a51-ac6b-43aa-b106-a29a8acc9065.PNG)
+![system flow](https://user-images.githubusercontent.com/81917271/167783709-01b72617-c234-452f-b1c9-7b8c06ee1688.PNG)
+
 ## 1. Data Crawling
 Only Chrome version 92 and previous gachon subject Search version is supported.    
 Crawl year, semester, subject etc from gachon university homepage.    
