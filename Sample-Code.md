@@ -111,7 +111,7 @@ Each professor's rating was predicted using MatrixFactorization with the ratings
 
 ### 2-2. Find Associations
 We find a correlation by applying FP-growth to data applied with MatrixFactorization and Stochastic gradient descent.     
-For exxample, a person who gives 40 points to a particular professor discovers the same characteristics as another particular professor giving 20 points.
+For example, a person who gives 40 points to a particular professor discovers the same characteristics as another particular professor giving 20 points.
 
     sgd_np = sgd_df.to_numpy()
     te = TransactionEncoder()
