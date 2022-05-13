@@ -2,10 +2,15 @@
     
 ![fsss](https://user-images.githubusercontent.com/81917271/167993890-afaf46fd-a2be-4e7f-9c5c-00012416aff7.png)    
 Due to COVID-19, we are taking classes through online lectures.
+
 Freshmen become difficult to make friends or seniors at school.
+
 They have difficulty in a lot of information because there are few people to get advice from.
+
 Especially, many people feel difficulty to register for lectures.
+
 Therefore, we think of a program that recommends lectures based on students' preferences.
+
 
 # Key features
 # Data Info
