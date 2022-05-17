@@ -21,5 +21,8 @@
 * hybrid_TFIDF.py:    
     
   **MatrixFactorization class** - Use SGD Algorithm to predict unforeseen ratings.    
-    
+    *arguments    
+     
   **required_rec function** - It is a function that analyzes the relationship between each lecture using the FP-growth algorithm with a rating predicted through matrix factorization and recommends lectures that suit students' preferences.    
+    
+    
