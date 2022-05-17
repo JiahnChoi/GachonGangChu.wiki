@@ -60,3 +60,5 @@
     
     new_result : List of lectures by new or new professors    
     
+* crawling.py: Crawls data from the Gachon school website.    
+    
