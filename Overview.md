@@ -19,7 +19,7 @@
 * **Feature** Academic number, lecture name, professor's name, grade etc
 # API    
 * hybrid_TFIDF.py:    
-  **Used Library** - numpy, pandas, mlxtend, flask, sklearn
+  **Used Library** - numpy, pandas, mlxtend, flask, sklearn    
     
   **MatrixFactorization class** - Use SGD Algorithm to predict unforeseen ratings.    
    
