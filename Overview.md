@@ -62,6 +62,10 @@
     
   **csv_to_dataFrame function** -     
     
+  * Returns    
+    
+    final : List of recommended lectures    
+    
   **make_cosine_matrix function** -    
     
   * arguments    
