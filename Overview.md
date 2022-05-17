@@ -74,7 +74,16 @@
     
   **get_recommendations function** -    
     
-
+  * arguments    
+    
+    course -    
+    
+    cosine_matrix -    
+    
+  * Returns
+    
+    result -    
+    
 * crawling.py : Crawls data from the Gachon school website.    
     
   **Used Library** - selenium, pandas    
