@@ -19,6 +19,7 @@
 * **Feature** Academic number, lecture name, professor's name, grade etc
 # API    
 * hybrid_TFIDF.py:    
+  **Used Library** - numpy, pandas, mlxtend, flask, sklearn
     
   **MatrixFactorization class** - Use SGD Algorithm to predict unforeseen ratings.    
    
@@ -44,7 +45,7 @@
     
   **new_rec function** - Among the classes that students can take, I recommend a newly opened lecture or a lecture taken by a new professor.
     
-  * arguments    
+  * arguments        
     
     SW : List of lectures    
     
