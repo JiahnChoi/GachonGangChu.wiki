@@ -40,7 +40,7 @@
     
   * Returns    
     
-    new_result : List of recommended lectures    
+    final : List of recommended lectures    
     
   **new_rec function** - Among the classes that students can take, I recommend a newly opened lecture or a lecture taken by a new professor.
     
@@ -53,3 +53,8 @@
     past : List of lectures two years ago      
     
     year : school year    
+    
+  * Returns
+    
+    new_result : List of lectures by new or new professors    
+    
