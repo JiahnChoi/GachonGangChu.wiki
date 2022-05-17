@@ -3,6 +3,7 @@
 ![system flow](https://user-images.githubusercontent.com/81917271/167784350-a012c502-dc0b-4e8f-8e92-bd48d39b319a.PNG)
 
 2. **TF-IDF**
+
 ![image](https://user-images.githubusercontent.com/79246888/168811606-91cd5ba4-d3a8-4a3f-9bfb-989c1958a416.png)
 
 
