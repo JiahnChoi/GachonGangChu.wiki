@@ -26,6 +26,6 @@
   **required_rec function** - It is a function that analyzes the relationship between each lecture using the FP-growth algorithm with a rating predicted through matrix factorization and recommends lectures that suit students' preferences.    
     
   * arguments
-    SW : List of lectures
-    student_ID : Student number
-    track : your taking track
+    SW : List of lectures    
+    student_ID : Student number    
+    track : your taking track    
