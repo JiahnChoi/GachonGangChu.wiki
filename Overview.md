@@ -27,5 +27,19 @@
     
   * arguments
     SW : List of lectures    
+    
     student_ID : Student number    
+    
     track : your taking track    
+    
+    year : school year    
+    
+    fav_pro : Most preferred professor's name    
+    
+    hate_pro : The professor's name one wants to avoid the most    
+    
+  * Returns    
+    
+    new_result : List of recommended lectures    
+    
+  **new_rec function**
