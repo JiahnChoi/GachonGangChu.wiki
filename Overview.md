@@ -42,4 +42,14 @@
     
     new_result : List of recommended lectures    
     
-  **new_rec function**
+  **new_rec function** - Among the classes that students can take, I recommend a newly opened lecture or a lecture taken by a new professor.
+    
+  * arguments    
+    
+    SW : List of lectures    
+    
+    prev : List of last year's lectures    
+    
+    past : List of lectures two years ago      
+    
+    year : school year    
