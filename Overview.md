@@ -60,6 +60,21 @@
     
     new_result : List of lectures by new or new professors    
     
+  **csv_to_dataFrame function** -     
+    
+  **make_cosine_matrix function** -    
+    
+  * arguments    
+    
+    dataFrame -    
+    
+  * Returns
+    
+    cosine_matrix -     
+    
+  **get_recommendations function** -    
+    
+
 * crawling.py : Crawls data from the Gachon school website.    
     
   **Used Library** - selenium, pandas    
