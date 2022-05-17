@@ -91,4 +91,8 @@
 * crawling.py : Crawls data from the Gachon school website.    
     
   **Used Library** - selenium, pandas    
+   
+* keyword.py :    
     
+  **Used Library** - pandas, Counter, Komoran    
+     
