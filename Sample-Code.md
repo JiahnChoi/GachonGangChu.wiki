@@ -4,7 +4,7 @@
 
 2. **TF-IDF**
 
-![image](https://user-images.githubusercontent.com/79246888/168811606-91cd5ba4-d3a8-4a3f-9bfb-989c1958a416.png)
+![system flow](https://user-images.githubusercontent.com/79246888/168811606-91cd5ba4-d3a8-4a3f-9bfb-989c1958a416.png)
 
 
 ## 1. Data Crawling
