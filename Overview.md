@@ -18,7 +18,7 @@
 * **Data Size** Recorded in the last three years, approximately 1,500 lecture information, 100 reviews
 * **Feature** Academic number, lecture name, professor's name, grade etc
 # API    
-* hybrid_TFIDF.py: The results from various recommendation methods are shown on the web through flask.    
+* hybrid_TFIDF.py : The results from various recommendation methods are shown on the web through flask.    
       
   **Used Library** - numpy, pandas, mlxtend, flask, sklearn    
     
@@ -60,5 +60,5 @@
     
     new_result : List of lectures by new or new professors    
     
-* crawling.py: Crawls data from the Gachon school website.    
+* crawling.py : Crawls data from the Gachon school website.    
     
