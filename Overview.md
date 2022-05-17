@@ -18,7 +18,7 @@
 * **Data Size** Recorded in the last three years, approximately 1,500 lecture information, 100 reviews
 * **Feature** Academic number, lecture name, professor's name, grade etc
 # API    
-* hybrid_TFIDF.py:    
+* hybrid_TFIDF.py: The results from various recommendation methods are shown on the web through flask.       
   **Used Library** - numpy, pandas, mlxtend, flask, sklearn    
     
   **MatrixFactorization class** - Use SGD Algorithm to predict unforeseen ratings.    
