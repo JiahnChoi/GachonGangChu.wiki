@@ -221,7 +221,7 @@ def getFromCSV(k):
     return outlineNgoal
 ```
 
-### 4-2. countNoun() 
+### 4-2. CountNoun 
 This function counts the frequency of appearance of nouns and store the words and number of times in the result.
 ```
 def countNoun(k, input):
@@ -252,7 +252,7 @@ TF-IDF stands for 'Term Frequency-Inverse Document Frequency' and is a method of
 Applying this to our topic, we judge that the word that appears a lot on all the syllabus is not an important word for that lecture. Therefore, we performed the task of picking keywords for each lecture using TF-IDF.
 
 
-### 5-1. csv_to_dataFrame()
+### 5-1. Csv to DataFrame    
 All subject names must be taken in a list form from the csv file. -> **course_name_list**    
 
 Keywords for all subjects should be combined into a single list. (But, remove the same keyword) -> **keyword_Word**     
@@ -268,7 +268,7 @@ Then, fill the empty compartment with zero to calculate cosine similarity.
 Dataframe filled in all the blanks were saved as csv file.
 
 
-### 5-2. make_cosine_matrix()
+### 5-2. Make Cosine Matrix    
 The cosine similarity is calculated using the dataFrame, which is the return value of csv_to_dataFrame().
 
 The result value was also expressed in a dataframe and saved as a new csv file.
@@ -284,7 +284,7 @@ def make_cosine_matrix(dataFrame):
     return cosine_matrix
 ```
 
-### 5-3. get_recommendations()
+### 5-3. Get recommendations    
 The 'lecture name' entered by the user and the 'Cosine Similarity Dataframe' calculated earlier are received as parameter values.
 
 The similarity between the lecture entered by the user and all other lectures is taken from the 'Cosine Similarity dataframe' and sorted.
