@@ -60,11 +60,11 @@
     
     new_result : List of lectures by new or new professors    
     
-  **csv_to_dataFrame function** -     
+  **csv_to_dataFrame function** - It is a function that reads the keyword csv file and converts it into a data frame form. The data frame is needed to calculate TFIDF.
     
   * Returns    
     
-    final : List of recommended lectures    
+    dataFrame : A data frame with a row as a Subject Name List and a column as a Keyword List.   
     
   **make_cosine_matrix function** -    
     
