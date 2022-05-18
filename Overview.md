@@ -60,39 +60,39 @@
     
     new_result : List of lectures by new or new professors    
     
-  **csv_to_dataFrame function** - It is a function that reads the keyword csv file and converts it into a data frame form. The data frame is needed to calculate TFIDF.
+  **csv_to_dataFrame function** - It is a function that reads the keyword csv file and converts it into a dataframe form. The dataframe is needed to calculate TFIDF.
     
   * Returns    
     
-    dataFrame : A data frame with a row as a Subject Name List and a column as a Keyword List.   
+    dataFrame : A dataframe with a row as a Subject Name List and a column as a Keyword List
     
   **make_cosine_matrix function** -    
     
   * arguments    
     
-    dataFrame -    
+    dataFrame : A dataframe with a row as a Subject Name List and a column as a Keyword List    
     
   * Returns
     
-    cosine_matrix -     
+    cosine_matrix : A dataframe that calculated cosine similarity     
     
-  **get_recommendations function** -    
+  **get_recommendations function** - Find a lecture that is similar to the user entered lecture in the dataframe calculated the cosine similarity and recommend the lecture to user. 
     
   * arguments    
     
-    course -    
+    course : Lecture name that user entered
     
-    cosine_matrix -    
+    cosine_matrix : A dataframe that calculated cosine similarity
     
   * Returns
     
-    result -    
+    result : A dataframe that the 5 most similar lectures
     
 * crawling.py : Crawls data from the Gachon school website.    
     
   **Used Library** - selenium, pandas    
    
-* keyword.py :    
+* keyword.py : Make keywords for each lecture
     
   **Used Library** - pandas, Counter, Komoran    
      
