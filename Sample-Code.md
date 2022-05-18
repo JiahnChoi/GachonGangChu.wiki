@@ -284,7 +284,7 @@ def make_cosine_matrix(dataFrame):
     return cosine_matrix
 ```
 
-### 5-3. Get recommendations    
+### 5-3. Get Recommendations    
 The 'lecture name' entered by the user and the 'Cosine Similarity Dataframe' calculated earlier are received as parameter values.
 
 The similarity between the lecture entered by the user and all other lectures is taken from the 'Cosine Similarity dataframe' and sorted.
