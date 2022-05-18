@@ -52,7 +52,7 @@ You should change the path of chromedriver to your own on the first line of the 
     test.tail()
 
 ## 2. Hybrid Filtering
-### 2-1. Predict grade
+### 2-1. Predict Grade
 I referred to the SKT recommendation system education lecture materials.   
 Each professor's rating was predicted using MatrixFactorization with the ratings of students who took each professor before.
 
@@ -147,7 +147,7 @@ Recommend using students' past lecture records. **Final** Dataframe is the list 
     final.drop(['점수'], axis=1, inplace=True)
     return final
 
-## 3. Recommend new 
+## 3. Recommend New 
 Recommend a new professor or a new lecture. **new_result** Dataframe is the list of recommendation.
 
     new = pd.DataFrame()
