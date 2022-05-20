@@ -18,7 +18,9 @@
 * **Data Size** Recorded in the last three years, approximately 1,500 lecture information, 100 reviews
 * **Feature** Academic number, lecture name, professor's name, grade etc
 # API    
-* ### hybrid_TFIDF.py : The results from various recommendation methods are shown on the web through flask  
+* ### hybrid_TFIDF.py    
+    
+  - The results from various recommendation methods are shown on the web through flask  
       
   **Used Library** - numpy, pandas, mlxtend, flask, sklearn    
     
@@ -88,11 +90,13 @@
     
     result : A dataframe that the 5 most similar lectures
     
-* ### crawling.py : Crawls data from the Gachon school website    
+* ### crawling.py    
+  - Crawls data from the Gachon school website    
     
   **Used Library** - selenium, pandas    
    
-* ### keyword.py : Make keywords for each lecture
+* ### keyword.py 
+  - Make keywords for each lecture
     
   **Used Library** - pandas, Counter, Komoran    
      
