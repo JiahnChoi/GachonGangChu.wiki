@@ -92,7 +92,7 @@
     
   **Used Library** - selenium, pandas    
    
-* ### keyword.py : Make keywords for each lecture**
+* ### keyword.py : Make keywords for each lecture
     
   **Used Library** - pandas, Counter, Komoran    
      
