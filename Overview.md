@@ -91,11 +91,13 @@
     result : A dataframe that the 5 most similar lectures
     
 * ### crawling.py    
+    
   - Crawls data from the Gachon school website    
     
   **Used Library** - selenium, pandas    
    
-* ### keyword.py 
+* ### keyword.py    
+    
   - Make keywords for each lecture
     
   **Used Library** - pandas, Counter, Komoran    
