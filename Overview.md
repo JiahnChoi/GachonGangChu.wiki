@@ -88,7 +88,7 @@
     
     result : A dataframe that the 5 most similar lectures
     
-* ### crawling.py : Crawls data from the Gachon school website**    
+* ### crawling.py : Crawls data from the Gachon school website    
     
   **Used Library** - selenium, pandas    
    
