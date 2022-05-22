@@ -13,6 +13,21 @@
 
 
 # Key features
+### 1. Recommendation for major courses
+Users are given simple input what is school year, grade, preferred professor, unpreferred professor. Based on the input, it recommends a lecture that the user prefers among the lectures that the user should take.
+
+### 2. Recommendation for new courses
+The following three cases are recommended regardless of the user's preference. 
+
+- If it's a lecture by a new professor
+
+- If it's a new lecture
+
+- If the name of the lecture has changed
+
+### 3. Recommendation for liberal arts courses
+When a user enters the name of a lecture that he or she has taken interestingly in the past, it recommends a lecture with a similar tendency.
+
 # Data Info
 * **Source** Crawling lecture information
 * **Data Size** Recorded in the last three years, approximately 1,500 lecture information, 100 reviews
