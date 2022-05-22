@@ -83,7 +83,7 @@ When a user enters the name of a lecture that he or she has taken interestingly 
     
     dataFrame : A dataframe with a row as a Subject Name List and a column as a Keyword List
     
-  **make_cosine_matrix function** -    
+  **make_cosine_matrix function** - It is a function that calculates cosine similarity.
     
   * arguments    
     
