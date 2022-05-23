@@ -3,7 +3,7 @@
 ![system flow](https://user-images.githubusercontent.com/81917271/167784350-a012c502-dc0b-4e8f-8e92-bd48d39b319a.PNG)
 
 **2. TF-IDF**
-![image](https://user-images.githubusercontent.com/79246888/168812300-7f01d825-eb69-4e9c-813e-63670ccc5d70.png)
+![image](https://user-images.githubusercontent.com/79246888/169736522-b7fce0d9-d586-4826-a39a-871aa8f4bc3a.png)
 
 
 ## 1. Data Crawling
