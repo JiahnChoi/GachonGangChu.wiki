@@ -1,2 +1,1 @@
-Demo video
-[Demo Youtube](https://youtu.be/sSDuUX7n_s4)
+[Demo Video](https://youtu.be/sSDuUX7n_s4)
